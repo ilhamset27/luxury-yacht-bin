@@ -1,0 +1,23 @@
+pkgbase = luxury-yacht-bin
+	pkgdesc = Cross-platform GUI desktop app for managing Kubernetes clusters
+	pkgver = 1.10.2
+	pkgrel = 1
+	url = https://luxury-yacht.app
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-only
+	depends = gtk3
+	depends = webkit2gtk-4.1
+	provides = luxury-yacht
+	conflicts = luxury-yacht
+	options = !strip
+	options = !debug
+	options = !emptydirs
+	source = LICENSE::https://raw.githubusercontent.com/luxury-yacht/app/v1.10.2/LICENSE
+	sha256sums = f817886ee6bb65ed3098a7987b1e9781653d15c71f85589ce0d2af663c66d373
+	source_x86_64 = https://github.com/luxury-yacht/app/releases/download/v1.10.2/luxury-yacht_v1.10.2_linux_amd64.deb
+	sha256sums_x86_64 = b42cdd58783e8e9e1a17035a35b00facd4d1b6b0252c5fe38f181819af317e5e
+	source_aarch64 = https://github.com/luxury-yacht/app/releases/download/v1.10.2/luxury-yacht_v1.10.2_linux_arm64.deb
+	sha256sums_aarch64 = 798448d44a592ce13ca9acf6773b42d4250636856b8f201bfd84850a92b80755
+
+pkgname = luxury-yacht-bin
